@@ -2,7 +2,7 @@ import React, { Component } from "react";
 import "./App.css";
 import initData from "./Data/data";
 import Column from "./column";
-import { DragDropContext } from "react-beautiful-dnd";
+import { DragDropContext } from "@hello-pangea/dnd";
 import Page from "./Components/page";
 
 class App extends Component {
