@@ -1,6 +1,6 @@
 import React, { Component } from "react";
 import Task from "./task";
-import { Droppable } from "react-beautiful-dnd";
+import { Droppable } from "@hello-pangea/dnd";
 
 class Column extends Component {
   render() {
